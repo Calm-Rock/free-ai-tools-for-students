@@ -167,6 +167,7 @@
 | **Quizlet** | 🆓 Free Tier | Flashcard and study platform. Free: unlimited sets, learn mode, Quizlet Learn AI. | [quizlet.com](https://quizlet.com) |
 | **Otter.ai** | 💰 Student Discount | AI meeting and lecture transcription. Free: 300 mins/month. Education plan available. | [otter.ai/education](https://otter.ai/education) |
 | **Forest App** | 🆓 FREE | Focus app that gamifies the Pomodoro technique. Free on Android. | [forestapp.cc](https://www.forestapp.cc) |
+| ReMynd | - | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 ---
 
